@@ -43,8 +43,10 @@ nav .links a.res{background:#fff;color:#151012;border-radius:99px;font-weight:60
 nav.solid .links a.res{background:var(--red);color:#fff}
 nav .snd{white-space:nowrap;background:none;border:1.5px solid currentColor;color:inherit;border-radius:99px;padding:6px 12px;font:500 13px/1 Archivo,sans-serif;cursor:pointer;min-height:32px}
 nav .t{font-size:14px;white-space:nowrap;opacity:.85}
+nav>*,nav .links a{flex:none}
+@media(max-width:1060px){nav .t,nav .links a.x{display:none}}
 @media(max-width:700px){nav{gap:10px}nav .t,nav .links a.x,nav .links a.c{display:none}nav .links a{padding:10px 6px}}
-@media(max-width:430px){nav .links a[href="#story"]{display:none}}
+@media(max-width:430px){nav .links a[href="#story"],nav .snd{display:none}}
 </style>
 <div class="cur" id="cur"></div><div class="ring" id="ring"></div>
 <nav>
